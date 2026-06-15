@@ -1,0 +1,14 @@
+build/
+*.o
+*.a
+*.so
+*.dylib
+nn_demo
+models/*.txt
+.DS_Store
+.vscode/
+.idea/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
